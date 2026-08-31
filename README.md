@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 🪪 About Me:
 I’m currently studying on IFSP - CJO<br>I’m looking to collaborate on open source projects and improving my portfolio<br>I’m looking for help with improving my abilities<br>I’m currently learning about TypeScript, React and Python
 
 
